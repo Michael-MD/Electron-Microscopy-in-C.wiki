@@ -5,7 +5,7 @@ Atom(int Z, float xf, float yf, float zf, int px, int py, float rx, float ry)
 The inputs are as follows: <br>
 &nbsp; &nbsp; Z: atomic number of atom <br>
 &nbsp; &nbsp; (xf, yf, zf): fractional position of atom in unit cell <br>
-&nbsp; &nbsp; (px, py): number of pixels of grid where calculations are carried out <br>
+&nbsp; &nbsp; (px, py): dimensions of grid where calculations are carried out in pixels <br>
 &nbsp; &nbsp; (rx, ry): real space length of unit cell in Ang. <br>
 
 ## Methods
