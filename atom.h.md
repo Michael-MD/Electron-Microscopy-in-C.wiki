@@ -1,4 +1,3 @@
-# atom.h
 atom.h is a class which stores information about a single atom. This will be used later for storing information about atoms in the crystal. The class constructor header is given by
 ```
 Atom(int Z, float xf, float yf, float zf, int px, int py, float rx, float ry)
@@ -9,6 +8,7 @@ The inputs are as follows:
 &nbsp; (px, py): number of pixels of grid where calculations are carried out
 &nbsp; (rx, ry): real space length of unit cell in Ang.
 
+## Methods
 The class has the following methods:
 ```
 vector<vector<float>> scatteringFactor();
