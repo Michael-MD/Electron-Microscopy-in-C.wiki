@@ -3,10 +3,10 @@ atom.h is a class which stores information about a single atom. This will be use
 Atom(int Z, float xf, float yf, float zf, int px, int py, float rx, float ry)
 ```
 The inputs are as follows:
-&nbsp; Z: atomic number of atom
-&nbsp; (xf, yf, zf): fractional position in x direction of unit cell
-&nbsp; (px, py): number of pixels of grid where calculations are carried out
-&nbsp; (rx, ry): real space length of unit cell in Ang.
+&nbsp; Z: atomic number of atom <br>
+&nbsp; (xf, yf, zf): fractional position in x direction of unit cell <br>
+&nbsp; (px, py): number of pixels of grid where calculations are carried out <br>
+&nbsp; (rx, ry): real space length of unit cell in Ang. <br>
 
 ## Methods
 The class has the following methods:
