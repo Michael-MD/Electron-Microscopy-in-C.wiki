@@ -3,7 +3,10 @@ Disclaimer 1: Although I have tested this code by reproducing the appropriate fi
 Disclaimer 2: I will assume you are already familiar with the theory of electron microscopy so it would be better to gain familiarity with this first before trying to read this wiki or use this code. I personally recommend Advanced computing in electron microscopy by Earl J. Kirkland 3rd Ed. which provides an extensive introduction.
 
 # Overview
-Here is an overview of the classes and their inheritance. From here you can either jump to a specific class you are trying to use. The top of the tree are the most fundamental classes while classes lower on the tree correspond are higher level and will likely be the classes you will be instantiating. Some files are simply for defining convenient functions that will be used repeatedly such as forier_utils.h (short for fourier utilities) which contains various fourier transform and matrix operations common to fourier transforms.
+Here is an overview of the classes and their inheritance. From here you can either jump to a specific class you are trying to use. '->' denotes used by
+atom.h -> crystal.h -> layer.h -> multislice.h -> CTEM.h and STEM.h.
+STEM.h -> ASTEM -> ADFSTEM, ABFSTEM and BFSTEM.
+The top of the tree are the most fundamental classes while classes lower on the tree correspond are higher level and will likely be the classes you will be instantiating. Some files are simply for defining convenient functions that will be used repeatedly such as forier_utils.h (short for fourier utilities) which contains various fourier transform and matrix operations common to fourier transforms.
 The files for defined for convince to be used for calculations are
 <ul>
 <li>constants.h</li>
