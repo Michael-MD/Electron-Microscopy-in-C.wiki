@@ -4,8 +4,10 @@ Disclaimer 2: I will assume you are already familiar with the theory of electron
 
 # Overview
 Here is an overview of the classes and their inheritance. From here you can either jump to a specific class you are trying to use. '->' denotes used by
+
 atom.h -> crystal.h -> layer.h -> multislice.h -> CTEM.h and STEM.h.
 STEM.h -> ASTEM -> ADFSTEM, ABFSTEM and BFSTEM.
+
 The top of the tree are the most fundamental classes while classes lower on the tree correspond are higher level and will likely be the classes you will be instantiating. Some files are simply for defining convenient functions that will be used repeatedly such as forier_utils.h (short for fourier utilities) which contains various fourier transform and matrix operations common to fourier transforms.
 The files for defined for convince to be used for calculations are
 <ul>
