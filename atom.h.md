@@ -15,9 +15,9 @@ vector<vector<float>> scatteringFactor();
 tuple<vector<vector<float>>,vector<vector<float>>> structureFactor();
 void calcPotential();
 ```
-When called these will calculate the scattering factor, structure factor and potential. However the potential will not be returned but stored in `vector<vector<float>> v` which is an attribute of the class.
-The scattering factor is given by 5.17 of kirkland.
-The structure factor is given by 5.23 of kirkland although this method only calculates F(q_\perp, q_z=0) in anticipation of the fourier projection theorem used to calculate the projected atomic potential.
+When called these will calculate the scattering factor, structure factor and potential. However the potential will not be returned but stored in `vector<vector<float>> v` which is an attribute of the class. <br>
+The scattering factor is given by 5.17 of kirkland. The parameters for the fit are stored in scattering_amplitude_coefficients.cpp. <br>
+The structure factor is given by 5.23 of kirkland although this method only calculates F(q_\perp, q_z=0) in anticipation of the fourier projection theorem used to calculate the projected atomic potential. <br>
 The atomic potential is given by 5.21 of kirkland.
-
+<br>
 Note: while the class has variables which can store occupancy and mean-square displacement, these are unused in the code currently.
