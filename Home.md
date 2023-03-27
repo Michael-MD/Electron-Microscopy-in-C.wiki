@@ -1,5 +1,5 @@
 Welcome to the Electron-Microscopy-in-C wiki! Here I'll go through how the code is structured so that by the end you'll understand how it all works and be able to modify it yourself. If you intend on using this code, you may fork although I would appreciate it if you email me at: mdei0001@student.monash.edu to left me know first.
-Disclaimer 1: Although I have tested this code by reproducing the appropriate figures from Kirkland, use this code under your own discretion.
+Disclaimer 1: Although I have tested this code by reproducing the appropriate figures from Kirkland, use this code at your own discretion.
 Disclaimer 2: I will assume you are already familiar with the theory of electron microscopy so it would be better to gain familiarity with this first before trying to read this wiki or use this code. I personally recommend Advanced computing in electron microscopy by Earl J. Kirkland 3rd Ed. which provides an extensive introduction.
 
 # Overview
