@@ -30,6 +30,7 @@ Files which contribute to the physics simulation directly are
 <li>ABFSTEM.h</li>
 </ul>
 Each of these files will be elaborated on in a separate section.
+
 # Notes
 Note 1: The fft convention used in kirkland is the opposite to the implementation used in code so whenever kirkland says to do an fft and inverse fft is done in the code. <br>
 Note 2: The code uses the fft from https://github.com/Michael-MD/Radix-2-FFT with the functions adapted to take in vectors rather than lists.
