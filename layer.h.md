@@ -4,12 +4,12 @@ The constructor header is as follows
 ```
 layer(float E, int px_u, int py_u, float rx_u, float ry_u, int tx, int ty, float deltaz)
 ```
-The inputs are as follows
-&nbsp; &nbsp; E: beam energy in eV
-&nbsp; &nbsp; (px_u, py_u): sampling of unit cell
-&nbsp; &nbsp; (rx_u, ry_u): real space dimensions of unit cell
-&nbsp; &nbsp; (tx, ty): unit cell tiling to for super cell
-&nbsp; &nbsp; deltaz: layer thickness in Ang.
+The inputs are as follows <br>
+&nbsp; &nbsp; E: beam energy in eV <br>
+&nbsp; &nbsp; (px_u, py_u): sampling of unit cell <br>
+&nbsp; &nbsp; (rx_u, ry_u): real space dimensions of unit cell <br>
+&nbsp; &nbsp; (tx, ty): unit cell tiling to for super cell <br>
+&nbsp; &nbsp; deltaz: layer thickness in Ang. <br>
 ## Mathods
 ### void calcTransmissionFunction()
 Calculates transmission function of unitcell and supercell and stores result in attributes t_re_u, t_im_u, t_re, t_im. The result stored has been bandwidth limited to 2/3 the maximum frequency.
